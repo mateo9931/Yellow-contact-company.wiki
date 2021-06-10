@@ -18,9 +18,6 @@ Ayuda a cubrir esa necesidad provocada por la pandemia ocasionada por el covid-1
 ![](https://github.com/mateo9931/LocCountingApp/blob/main/src/main/images/yellowcompany.png)
 
 
-### historias de usuario
-
-![](https://github.com/mateo9931/LocCountingApp/blob/main/src/main/images/casosdeuso.png)
 
 
 
