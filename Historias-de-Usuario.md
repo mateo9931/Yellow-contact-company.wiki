@@ -21,7 +21,7 @@ COMO adminstrador QUIERO modificar usuario PARA PODER realizar ajuste de informa
 ### Consultar Usuarios
 COMO administrador QUIERO consultar usuarios PARA PODER generar reportes y conocer los colaboradores de una empresa
 
-## Colaborador
+## COLABORADOR
 
 ### Consultar Usuarios
 COMO colaborador.
