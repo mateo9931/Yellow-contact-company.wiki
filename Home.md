@@ -15,6 +15,8 @@ Yellow company es la manera de poder contactarte con mas facilidad con cualquier
 
 Ayuda a cubrir esa necesidad provocada por la pandemia ocasionada por el covid-19 en donde para todos es mas complicado saber con quien se debe comunicar y a quien buscar para resolver una necesidad al estar en la modalidad de trabajo virtual.
 
+![](https://github.com/mateo9931/LocCountingApp/blob/main/src/main/images/yellowcompany.png)
+
 
 
 
